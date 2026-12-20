@@ -53,6 +53,10 @@ professional_service:
 - role: Technical Program Committee (TPC) Member
   conference: PerCom
   year: 2027
+# Source: https://ubicomp.hosting.acm.org/ubicompiswc2025_wp/posters-and-demos/
+- role: Poster/Demo Technical Program Committee (TPC) Member
+  conference: UbiComp / ISWC
+  year: 2025
 
 awards:
 - name: Excellent Doctoral Dissertation Award, ACM SIGMOBILE China
