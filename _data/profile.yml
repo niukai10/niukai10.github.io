@@ -49,6 +49,11 @@ experience:
     position: Senior Algorithm Engineer
     date: Sep. 2021 - Nov. 2025
 
+professional_service:
+- role: Technical Program Committee (TPC) Member
+  conference: PerCom
+  year: 2027
+
 awards:
 - name: Excellent Doctoral Dissertation Award, ACM SIGMOBILE China
   date: 2022
